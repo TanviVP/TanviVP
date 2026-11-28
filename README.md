@@ -12,7 +12,7 @@ I turn messy data into clear dashboards and decisions. Final-year IT student at 
 
 | Project | Business question | Tools | Key finding |
 |---|---|---|---|
-| [Crime Against Women in India Dashboard](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India) | Which states and crime types are rising, and where should attention go? | Power BI, Python | [Crime Growth Rate is 12%] |
+| [Crime Against Women in India Dashboard](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India) | Which states and crime types are rising, and where should attention go? | Power BI, Python, Excel | Crime Growth Rate is 12% |
 | [Vodafone Idea Financial Analysis & Forecasting](https://github.com/TanviVP/Vodafone-idea-analysis) | How have revenue and losses trended, and what does the forecast show? | Python, forecasting | [add 1 finding with a number] |
 | [SQL project: coming soon] | [business question] | PostgreSQL/MySQL | [finding] |
 | [Hashtag Genius](https://github.com/TanviVP/Hashtag-Genius-) ([demo](https://hashtag-genuis.streamlit.app/)) | Can text be turned into relevant hashtags? | Python, TF-IDF, Streamlit | Bonus ML project |
