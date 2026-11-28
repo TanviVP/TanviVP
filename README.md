@@ -1,127 +1,40 @@
 # Hi, I'm Tanvi Pakhale 👋
 
-### AI/ML Engineer | NLP Enthusiast | Final Year IT Student
+### Data Analyst | BI Developer | SQL Developer
 
-🎓 Final Year Information Technology Student at Savitribai Phule Pune University
-🤖 Passionate about Artificial Intelligence, Machine Learning, NLP, and Generative AI
-📊 Interested in building intelligent systems that solve real-world business problems
-📍 Pune, India
+I turn messy data into clear dashboards and decisions. Final-year IT student at Savitribai Phule Pune University, based in Pune, India, and open to data analyst, BI, and SQL roles.
 
----
-
-## 🚀 About Me
-
-I'm an aspiring AI/ML Engineer with hands-on experience in developing machine learning applications, NLP-based recommendation systems, and data analytics dashboards.
-
-I enjoy transforming raw data into actionable insights and building end-to-end AI solutions—from data preprocessing and model development to deployment using modern web technologies.
-
-Currently focused on:
-
-* Generative AI & Large Language Models (LLMs)
-* Natural Language Processing (NLP)
-* Machine Learning & Recommendation Systems
-* Data Analytics & Visualization
-* Data Structures & Algorithms
+**Core stack:** SQL • Power BI (DAX, Power Query, data modeling) • Python (pandas, NumPy, Matplotlib) • Excel
 
 ---
 
-## 🛠️ Technical Skills
+## 📊 Featured Projects
 
-### Programming Languages
-
-Python • SQL • C++ • TypeScript
-
-### Artificial Intelligence & Machine Learning
-
-Machine Learning • NLP • TF-IDF • Cosine Similarity • Scikit-learn • Feature Engineering • Model Evaluation
-
-### Data Analytics
-
-Power BI • Excel • Data Visualization • Dashboard Development • Business Analytics
-
-### Web Development & Deployment
-
-Streamlit • Flask • Angular • Git • GitHub
-
-### Currently Learning
-
-FastAPI • LangChain • RAG Applications • LLM APIs • Advanced DSA
+| Project | Business question | Tools | Key finding |
+|---|---|---|---|
+| [Crime Against Women in India Dashboard](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India) | Which states and crime types are rising, and where should attention go? | Power BI, Python | [add 1 finding with a number] |
+| [Vodafone Idea Financial Analysis & Forecasting](https://github.com/TanviVP/Vodafone-idea-analysis) | How have revenue and losses trended, and what does the forecast show? | Python, forecasting | [add 1 finding with a number] |
+| [SQL project: coming soon] | [business question] | PostgreSQL/MySQL | [finding] |
+| [Hashtag Genius](https://github.com/TanviVP/Hashtag-Genius-) ([demo](https://hashtag-genuis.streamlit.app/)) | Can text be turned into relevant hashtags? | Python, TF-IDF, Streamlit | Bonus ML project |
 
 ---
 
-## 🌟 Featured Projects
+## 🛠️ Skills
 
-### 🔹 Hashtag Genius
-
-AI-powered hashtag recommendation system that generates relevant hashtags from user text using NLP techniques.
-
-**Tech Stack:** Python, NLP, TF-IDF, Cosine Similarity, Streamlit
-
-🔗 GitHub: https://github.com/TanviVP/Hashtag-Genius-
-🌐 Live Demo: https://hashtag-genuis.streamlit.app/
+**SQL:** joins, CTEs, window functions, subqueries, [add what you actually know]
+**BI:** Power BI, DAX, Power Query, dashboard design
+**Python:** pandas, NumPy, Matplotlib/Seaborn, scikit-learn
+**Tools:** Excel, Git/GitHub, Streamlit
 
 ---
 
-### 🔹 Dyslexia Detection Using AI
-
-Machine Learning platform designed to identify dyslexia indicators through reading pattern analysis.
-
-**Tech Stack:** Python, Machine Learning, TypeScript
-
-🔗 GitHub: https://github.com/TanviVP/Dyslexia-detection-using-AI-
+## 🏆 Certifications & Achievements
+- HackerRank SQL Gold Badge
+- Kaggle: Machine Learning, Data Visualization
+- Salesforce Fundamentals
+- 1st in Pune, 5th nationally, HDFC ERGO Quiz Competition
 
 ---
 
-### 🔹 Vodafone Idea Financial Analysis & Forecasting
-
-Comprehensive analysis of Vodafone Idea's financial performance, trend identification, loss analysis, and future forecasting.
-
-**Tech Stack:** Python, Data Analysis, Forecasting
-
-🔗 GitHub: https://github.com/TanviVP/Vodafone-idea-analysis
-
----
-
-### 🔹 Crime Against Women in India Dashboard
-
-Interactive analytics dashboard built using NCRB datasets to uncover trends and patterns related to crimes against women.
-
-**Tech Stack:** Power BI, Python, Data Analytics
-
-🔗 GitHub: https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India
-
----
-
-## 🏆 Achievements & Certifications
-
-🥇 1st Rank in Pune & 5th Rank Nationally – HDFC ERGO Quiz Competition
-
-🏅 HackerRank SQL Gold Badge
-
-📜 Salesforce Fundamentals
-
-📜 Kaggle Machine Learning Certification
-
-📜 Kaggle Data Visualization Certification
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanviVP\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanviVP\&layout=compact)
-
----
-
-## 🤝 Let's Connect
-
-📧 Email: [tanvi.v.pakhale29@gmail.com](mailto:tanvi.v.pakhale29@gmail.com)
-
-💼 LinkedIn: https://www.linkedin.com/in/tanvi-pakhale-454a6a259/
-
-🐙 GitHub: https://github.com/TanviVP
-
----
-
-### "Building AI solutions that transform data into impact."
+## 📫 Contact
+[Email](mailto:tanvi.v.pakhale29@gmail.com) • [LinkedIn](https://www.linkedin.com/in/tanvi-pakhale-454a6a259/)
