@@ -21,7 +21,7 @@ I turn messy data into clear dashboards and decisions. Final-year IT student at 
 
 ## 🛠️ Skills
 
-**SQL:** joins, CTEs, window functions, subqueries, [add what you actually know]
+**SQL:** joins, CTEs, window functions, subqueries
 **BI:** Power BI, DAX, Power Query, dashboard design
 **Python:** pandas, NumPy, Matplotlib/Seaborn, scikit-learn
 **Tools:** Excel, Git/GitHub, Streamlit
