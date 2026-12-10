@@ -2,7 +2,7 @@
 
 ### Data Analyst | BI Developer | SQL Developer
 
-I turn messy data into clear dashboards and decisions. Final-year IT student at Savitribai Phule Pune University, based in Pune, India, and open to data analyst, BI, and SQL roles.
+I turn messy data into clear dashboards and decisions. Engineering Graduate in IT from International Institute of Information Technology(Affilated to SPPU), based in Pune, India, and open to data analyst, BI, and SQL roles.
 
 **Core stack:** SQL • Power BI (DAX, Power Query, data modeling) • Python (pandas, NumPy, Matplotlib) • Excel
 
