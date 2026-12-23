@@ -1,83 +1,75 @@
-# Hi, I'm Tanvi Pakhale
+# Hi, I'm Tanvi Pakhale 👋
 
-**AI/ML Engineer (B.E. Information Technology, 2026) | Pune, India | Open to relocate**
+### Data Analyst | BI Developer | SQL Developer
 
-I build applied AI systems end to end: data, model, API and web app. My ICTIS 2026 paper covers an AI screening platform for early dyslexia detection, and I previously built procurement analytics at ARG Supply Tech.
+I'm an Information Technology Engineering graduate (2026) based in Pune, India, passionate about transforming raw data into meaningful business insights through data analytics, visualization and problem-solving.
 
-📧 tanvi.v.pakhale29@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/tanvi-pakhale-454a6a259/)
+I work with SQL, Power BI, Advanced Excel and Python to analyze datasets, identify trends, build interactive dashboards and support data-driven decision-making.
 
----
+### 🛠️ Technical Skills
 
-## Featured work
+- **SQL:** PostgreSQL, Joins, CTEs, Window Functions, Subqueries, Aggregations, Query Optimization
+- **Power BI:** DAX, Power Query, Data Modeling, Interactive Dashboards
+- **Python:** Pandas, NumPy, Matplotlib
+- **Excel:** Advanced Excel, Pivot Tables, Data Cleaning, Data Analysis
+- **Other:** Data Cleaning, Exploratory Data Analysis (EDA), Data Quality Validation, Business Reporting
 
-### 🧠 [Dyslexia Detection Using AI](https://github.com/TanviVP/Dyslexia-detection-using-AI-) · *ICTIS 2026*
-Web platform that classifies early dyslexia risk (Low / Moderate / High) from webcam gaze tracking, reading and speech behaviour, with no special eye-tracking hardware.
-- Compared CNN, XGBoost and a fusion model: **92% accuracy and F1** for fusion vs 90% (XGBoost) and 88% (CNN), on a synthetic behavioural dataset
-- FastAPI backend, React + TypeScript frontend, PostgreSQL, JWT authentication, parental consent flow, parent/teacher progress dashboard
-- Team of 4 · Paper accepted and presented at ICTIS 2026
+### 📊 Featured Projects
 
-`Python` `FastAPI` `XGBoost` `CNN` `React` `TypeScript` `PostgreSQL` `MediaPipe`
+#### 1. Olist E-commerce SQL Analytics
+**PostgreSQL | Advanced SQL | Business Analytics**
 
-### 🏷️ [Hashtag Genius](https://github.com/TanviVP/Hashtag-Genius-) · [Live demo](https://hashtag-genuis.streamlit.app/)
-Recommends relevant hashtags from user text using TF-IDF and cosine similarity, deployed as a Streamlit app.
+- Performed end-to-end analysis of a Brazilian e-commerce dataset using PostgreSQL.
+- Developed 16 SQL scripts covering business analysis, data exploration and data quality validation.
+- Applied advanced SQL techniques including CTEs, window functions, joins and aggregations.
+- Analyzed customer behavior, sales performance, order trends, payments, deliveries and seller performance.
+- Documented business insights, data dictionary, ER diagram, query results and query optimization findings.
 
-`Python` `NLP` `scikit-learn` `Streamlit`
+🔗 [View Project](https://github.com/TanviVP/Olist-Ecommerce-SQL-Analytics)
 
-### 📞 [Vodafone Idea Financial Analysis & Forecasting](https://github.com/TanviVP/Vodafone-idea-analysis)
-7-page Power BI report with a forecasting page, fed by a Python pipeline that extracts quarterly financials from PDF reports into structured Excel data. Finding: FY25 net loss fell 12%, yet interest and depreciation stayed at 2.5× EBITDA.
+#### 2. Procurement & Vendor Analytics Dashboard
+**Power BI | Advanced Excel | Data Analysis**
 
-`Power BI` `Python` `DAX` `Power Query`
+- Analyzed approximately 14,000 procurement records.
+- Cleaned, standardized and categorized procurement data.
+- Developed a six-page interactive Power BI dashboard covering Summary, Material, Vendor, Plant, Outlier and SOB analysis.
+- Identified vendor performance patterns and procurement cost optimization opportunities.
 
-### 📊 [Crimes Against Women in India Dashboard](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India)
-Interactive dashboard analysing 1.2M+ registered crimes (2020–2022) across states, with KPIs, trends and drill-downs.
+#### 3. Vodafone Idea Financial Analysis & Forecasting
+**Power BI | Python | Financial Analytics**
 
-`Power BI` `Power Query` `Excel`
+- Analyzed Vodafone Idea's financial performance using publicly available financial reports.
+- Extracted and transformed financial data using Python.
+- Developed a seven-page Power BI report covering financial performance and forecasting.
+- Presented financial trends and key business insights through interactive visualizations.
 
-<!-- TODO: add the RAG project here once it's built, and put it FIRST. -->
+#### 4. Crime Against Women in India
+**Power BI | Data Analysis | Data Visualization**
 
----
+- Analyzed crime statistics across Indian states and union territories.
+- Identified geographical patterns and changes in reported crime trends.
+- Highlighted regional differences and significant findings through interactive dashboards.
 
-## Experience
+🔗 [View Project](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India)
 
-**Data Analyst / BI Intern, ARG Supply Tech** (Feb–May 2025)
-Built an 8-page Power BI dashboard on 15,000+ procurement records (INR 25.8 Cr spend). Found INR 1.85 Cr (~7%) in potential savings and that 76% of materials were single-sourced.
+#### 5. Hashtag Genius
+**Python | Streamlit | Machine Learning Concepts**
 
-**Freelance Data Automation Developer** (May 2025)
-Automated PDF-to-Excel conversion with Python, replacing manual data entry for a client.
+- Developed a hashtag recommendation application using TF-IDF and cosine similarity.
+- Processed text data to identify relevant hashtags.
+- Built an interactive application using Streamlit.
 
----
+### 🎓 Education
 
-## Skills
+**Bachelor of Engineering – Information Technology**  
+Savitribai Phule Pune University  
+2022 – 2026 | CGPA: 8.17/10
 
-| | |
-|---|---|
-| **Languages** | Python, SQL, TypeScript, C++ |
-| **ML / AI** | scikit-learn, XGBoost, CNNs, feature engineering, model evaluation, NLP (TF-IDF) |
-| **Backend** | FastAPI, Flask, REST APIs, JWT authentication |
-| **Frontend** | React, TypeScript, Streamlit |
-| **Data** | PostgreSQL, MySQL, SQL Server, Pandas, NumPy |
-| **Analytics** | Power BI, DAX, Power Query, Excel, Tableau |
-| **Tools** | Git, GitHub |
+### 📫 Connect With Me
 
-### Currently building
-<!-- TODO: only keep this section if true and in progress. -->
-- A RAG application with source citations and answer evaluation (LangChain, embeddings, vector database)
-- Adding automated tests and CI to my existing projects (pytest, Docker, GitHub Actions)
-
----
-
-## Certifications and recognition
-
-- Microsoft PL-300 Power BI Data Analyst *(in progress)*
-- HackerRank SQL Gold Badge
-- Kaggle: Machine Learning, Data Visualization
-- Salesforce Fundamentals
-- 1st in Pune and 5th nationally, HDFC ERGO Quiz Competition
+- **LinkedIn:** [Tanvi Pakhale](https://linkedin.com/in/tanvi-pakhale-454a6a259/)
+- **GitHub:** [TanviVP](https://github.com/TanviVP)
 
 ---
 
-## Let's connect
-
-Looking for AI/ML engineering and applied data roles. Happy to chat about any of the projects above.
-
-📧 tanvi.v.pakhale29@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/tanvi-pakhale-454a6a259/)
+💡 *Always learning, analyzing and building projects that turn data into actionable insights.*
