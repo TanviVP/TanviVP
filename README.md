@@ -1,75 +1,80 @@
 # Hi, I'm Tanvi Pakhale 👋
 
-### Data Analyst | BI Developer | SQL Developer
+**Data Analyst | BI Developer | SQL Developer** · Pune, India
 
-I'm an Information Technology Engineering graduate (2026) based in Pune, India, passionate about transforming raw data into meaningful business insights through data analytics, visualization and problem-solving.
+IT Engineering graduate (2026) skilled in SQL, Power BI, Excel and Python. Looking for entry-level data analyst and BI roles where I can turn data into business decisions.
 
-I work with SQL, Power BI, Advanced Excel and Python to analyze datasets, identify trends, build interactive dashboards and support data-driven decision-making.
+📫 [LinkedIn](https://linkedin.com/in/tanvi-pakhale-454a6a259/) · [Email](mailto:tanvi.v.pakhale29@gmail.com)
 
-### 🛠️ Technical Skills
+## 💼 Experience
 
-- **SQL:** PostgreSQL, Joins, CTEs, Window Functions, Subqueries, Aggregations, Query Optimization
-- **Power BI:** DAX, Power Query, Data Modeling, Interactive Dashboards
-- **Python:** Pandas, NumPy, Matplotlib
-- **Excel:** Advanced Excel, Pivot Tables, Data Cleaning, Data Analysis
-- **Other:** Data Cleaning, Exploratory Data Analysis (EDA), Data Quality Validation, Business Reporting
+**Data Analyst / BI Intern, ARG Supply Tech** (Feb 2025 – May 2025)
 
-### 📊 Featured Projects
+Procurement analytics across 15,000+ records, INR 25.8 Cr spend, 296 suppliers and 21 plants.
+- Identified INR 1.85 Cr (about 7%) in potential savings using DAX rate variance analysis
+- Found that 95 materials (11%) drove 75% of spend and 19 vendors (6%) drove 74%
+- Flagged single-source dependency for 637 of 835 materials (76%), covering 54% of spend
+- Built an 8-page Power BI dashboard on cleaned and validated procurement data
 
-#### 1. Olist E-commerce SQL Analytics
-**PostgreSQL | Advanced SQL | Business Analytics**
+**Freelance Data Automation Developer** (May 2025)
+- Automated client PDF-to-Excel conversion with Python, replacing manual data entry
 
-- Performed end-to-end analysis of a Brazilian e-commerce dataset using PostgreSQL.
-- Developed 16 SQL scripts covering business analysis, data exploration and data quality validation.
-- Applied advanced SQL techniques including CTEs, window functions, joins and aggregations.
-- Analyzed customer behavior, sales performance, order trends, payments, deliveries and seller performance.
-- Documented business insights, data dictionary, ER diagram, query results and query optimization findings.
+## 📊 Featured Projects
 
-🔗 [View Project](https://github.com/TanviVP/Olist-Ecommerce-SQL-Analytics)
+### 🛒 [Olist E-commerce SQL Analytics](https://github.com/TanviVP/Olist-Ecommerce-SQL-Analytics)
+`PostgreSQL` `CTEs` `Window Functions`
 
-#### 2. Procurement & Vendor Analytics Dashboard
-**Power BI | Advanced Excel | Data Analysis**
+End-to-end analysis of a Brazilian e-commerce dataset covering customers, sales, payments, deliveries and sellers.
+- Wrote 16 SQL scripts for exploration, data quality checks and business analysis
+- Documented the data dictionary, ER diagram, query results and optimization findings
+- Analyzed about 99K orders, including RFM segmentation and cohort retention
+- **Key insight:** the top 20% of products earned 74.82% of item revenue
+- **Key insight:** average review scores fell as delivery delays grew
 
-- Analyzed approximately 14,000 procurement records.
-- Cleaned, standardized and categorized procurement data.
-- Developed a six-page interactive Power BI dashboard covering Summary, Material, Vendor, Plant, Outlier and SOB analysis.
-- Identified vendor performance patterns and procurement cost optimization opportunities.
+### 📉 [Vodafone Idea Financial Analysis & Forecasting](https://github.com/TanviVP/Vodafone-idea-analysis)
+`Power BI` `Python`
 
-#### 3. Vodafone Idea Financial Analysis & Forecasting
-**Power BI | Python | Financial Analytics**
+Seven-page report on financial performance and forecasts, built from public financial reports.
+- Extracted and transformed the data with Python
+- **Key insight:** FY25 net loss fell 12% to INR 274 billion, but interest and depreciation were still about 2.5x EBITDA
 
-- Analyzed Vodafone Idea's financial performance using publicly available financial reports.
-- Extracted and transformed financial data using Python.
-- Developed a seven-page Power BI report covering financial performance and forecasting.
-- Presented financial trends and key business insights through interactive visualizations.
+### 🧠 [AI-Powered Dyslexia Detection & Adaptive Literacy Platform](https://github.com/TanviVP/Dyslexia-detection-using-AI-)
+`Python` `CNN` `XGBoost` `FastAPI` `React` `PostgreSQL`
 
-#### 4. Crime Against Women in India
-**Power BI | Data Analysis | Data Visualization**
+Behavioural risk classification from eye-gaze, reading speed and fixation signals, with progress tracking for parents and teachers.
+- **Result:** 92% accuracy and F1-score with CNN-XGBoost fusion (XGBoost 90%, CNN 88%), tested on synthetic behavioural data
+- Team project (4 members)
+- Research paper accepted and presented at ICTIS 2026
 
-- Analyzed crime statistics across Indian states and union territories.
-- Identified geographical patterns and changes in reported crime trends.
-- Highlighted regional differences and significant findings through interactive dashboards.
+### 🗺️ [Crime Against Women in India](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India)
+`Power BI` `Data Visualization`
 
-🔗 [View Project](https://github.com/TanviVP/Analysis-of-Crime-against-Women-in-India)
+Interactive dashboard with KPIs, trend reports and drill-downs across Indian states and union territories.
+- Analyzed 1.2M+ registered crimes (2020–2022) using data cleaned in Power Query
+- **Key insight:** Uttar Pradesh reported the most cases (171K)
 
-#### 5. Hashtag Genius
-**Python | Streamlit | Machine Learning Concepts**
+### #️⃣ [Hashtag Genius](https://github.com/TanviVP/Hashtag-Genius-) · [Live demo](https://hashtag-genuis.streamlit.app/)
+`Python` `NLP` `TF-IDF` `Streamlit`
 
-- Developed a hashtag recommendation application using TF-IDF and cosine similarity.
-- Processed text data to identify relevant hashtags.
-- Built an interactive application using Streamlit.
+App that recommends relevant hashtags for your text using TF-IDF and cosine similarity.
 
-### 🎓 Education
+## 🛠️ Skills
 
-**Bachelor of Engineering – Information Technology**  
-Savitribai Phule Pune University  
-2022 – 2026 | CGPA: 8.17/10
+| Area | Tools and techniques |
+|---|---|
+| SQL | PostgreSQL, MySQL, SQL Server, joins, CTEs, window functions, subqueries, query optimization |
+| Power BI | DAX, Power Query, data modeling, interactive dashboards |
+| Other BI | Tableau |
+| Python | Pandas, NumPy, Matplotlib |
+| Excel | Pivot tables, data cleaning, analysis |
+| Analysis | EDA, data quality validation, business reporting |
 
-### 📫 Connect With Me
+## 🎓 Education
 
-- **LinkedIn:** [Tanvi Pakhale](https://linkedin.com/in/tanvi-pakhale-454a6a259/)
-- **GitHub:** [TanviVP](https://github.com/TanviVP)
+**B.E. Information Technology**, International Institute of Information Technology, Pune (SPPU) · 2022–2026 · CGPA 8.17/10
 
----
+## 🏆 Achievements
 
-💡 *Always learning, analyzing and building projects that turn data into actionable insights.*
+- 1st in Pune and 5th nationally, HDFC ERGO Quiz Competition
+- HackerRank SQL Gold Badge
+- Kaggle certifications in Data Visualization and Machine Learning
