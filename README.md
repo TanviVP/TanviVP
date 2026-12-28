@@ -37,7 +37,7 @@ End-to-end analysis of a Brazilian e-commerce dataset covering customers, sales,
 Seven-page report on financial performance and forecasts, built from public financial reports.
 - Extracted and transformed the data with Python
 - **Key insight:** FY25 net loss fell 12% to INR 274 billion, but interest and depreciation were still about 2.5x EBITDA
--[Vodafone Idea dashboard](images/vodafone.png)
+-[Vodafone Idea dashboard](https://github.com/TanviVP/Vodafone-idea-analysis/tree/main/images)
 
 ### 🧠 [AI-Powered Dyslexia Detection & Adaptive Literacy Platform](https://github.com/TanviVP/Dyslexia-detection-using-AI-)
 `Python` `CNN` `XGBoost` `FastAPI` `React` `PostgreSQL`
