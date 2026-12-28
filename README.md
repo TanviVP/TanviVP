@@ -53,7 +53,10 @@ Behavioural risk classification from eye-gaze, reading speed and fixation signal
 Interactive dashboard with KPIs, trend reports and drill-downs across Indian states and union territories.
 - Analyzed 1.2M+ registered crimes (2020–2022) using data cleaned in Power Query
 - **Key insight:** Uttar Pradesh reported the most cases (171K)
--![Crimes Against Women in India](images/images/images)
+-![Crimes Against Women in India](<img width="1366" height="768" alt="Screenshot (736)" src="https://github.com/user-attachments/assets/89f1d84a-bc03-41d3-821f-a912f4b1ec39" />
+
+
+)
 
 ### #️⃣ [Hashtag Genius](https://github.com/TanviVP/Hashtag-Genius-) · [Live demo](https://hashtag-genuis.streamlit.app/)
 `Python` `NLP` `TF-IDF` `Streamlit`
