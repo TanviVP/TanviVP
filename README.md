@@ -37,7 +37,16 @@ End-to-end analysis of a Brazilian e-commerce dataset covering customers, sales,
 Seven-page report on financial performance and forecasts, built from public financial reports.
 - Extracted and transformed the data with Python
 - **Key insight:** FY25 net loss fell 12% to INR 274 billion, but interest and depreciation were still about 2.5x EBITDA
--[Vodafone Idea dashboard](https://github.com/TanviVP/Vodafone-idea-analysis/tree/main/images)
+-[Vodafone Idea dashboard](
+<img width="1366" height="768" alt="Screenshot (729)" src="https://github.com/user-attachments/assets/b0f037db-74c8-4ec6-aadc-4d2d20727241" />
+<img width="1366" height="768" alt="Screenshot (734)" src="https://github.com/user-attachments/assets/b61269e4-e064-47b5-960b-d64f2c4ef726" />
+<img width="1366" height="768" alt="Screenshot (733)" src="https://github.com/user-attachments/assets/58897ab7-4217-4ea1-8c7e-859a6873c5f4" />
+<img width="1366" height="768" alt="Screenshot (732)" src="https://github.com/user-attachments/assets/45663dc3-8b23-4415-afda-c281c6cd9c16" />
+<img width="1366" height="768" alt="Screenshot (731)" src="https://github.com/user-attachments/assets/6e3aa08f-a64d-428d-baf6-0ca680616dc1" />
+<img width="1366" height="768" alt="Screenshot (730)" src="https://github.com/user-attachments/assets/294ac5ca-5695-4b04-9e70-61da03574d07" />
+<img width="1366" height="768" alt="Screenshot (735)" src="https://github.com/user-attachments/assets/36014eaa-12ac-4600-829f-c82fbebb747d" />
+
+)
 
 ### 🧠 [AI-Powered Dyslexia Detection & Adaptive Literacy Platform](https://github.com/TanviVP/Dyslexia-detection-using-AI-)
 `Python` `CNN` `XGBoost` `FastAPI` `React` `PostgreSQL`
