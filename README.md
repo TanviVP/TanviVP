@@ -45,7 +45,6 @@ Seven-page report on financial performance and forecasts, built from public fina
 <img width="1366" height="768" alt="Screenshot (731)" src="https://github.com/user-attachments/assets/6e3aa08f-a64d-428d-baf6-0ca680616dc1" />
 <img width="1366" height="768" alt="Screenshot (730)" src="https://github.com/user-attachments/assets/294ac5ca-5695-4b04-9e70-61da03574d07" />
 <img width="1366" height="768" alt="Screenshot (735)" src="https://github.com/user-attachments/assets/36014eaa-12ac-4600-829f-c82fbebb747d" />
-
 )
 
 ### 🧠 [AI-Powered Dyslexia Detection & Adaptive Literacy Platform](https://github.com/TanviVP/Dyslexia-detection-using-AI-)
@@ -63,8 +62,6 @@ Interactive dashboard with KPIs, trend reports and drill-downs across Indian sta
 - Analyzed 1.2M+ registered crimes (2020–2022) using data cleaned in Power Query
 - **Key insight:** Uttar Pradesh reported the most cases (171K)
 -![Crimes Against Women in India](<img width="1366" height="768" alt="Screenshot (736)" src="https://github.com/user-attachments/assets/89f1d84a-bc03-41d3-821f-a912f4b1ec39" />
-
-
 )
 
 ### #️⃣ [Hashtag Genius](https://github.com/TanviVP/Hashtag-Genius-) · [Live demo](https://hashtag-genuis.streamlit.app/)
